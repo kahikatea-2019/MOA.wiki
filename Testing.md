@@ -10,7 +10,7 @@ https://github.com/don-smith/reka/tree/master/test/e2e
 https://github.com/don-smith/reka/tree/master/test/client/components  
   
 ### Testing Actions and Reducers: 
-https://github.com/kahikatea-2019/code-from-class/tree/master/S06E01-2 
+https://github.com/kahikatea-2019/code-from-class/tree/master/s06e01-2 
 https://github.com/don-smith/reka/tree/master/test/client/actions  
 https://github.com/don-smith/reka/tree/master/test/client/reducers  
 
