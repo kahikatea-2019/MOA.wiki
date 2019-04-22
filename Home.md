@@ -1,4 +1,4 @@
-🎉 Welcome to the EDAMAME wiki 🎉
+🎉 Welcome to the MOA wiki 🎉
 
 The [wiki](https://help.github.com/articles/about-wikis/) is our home for documentation on this project.
 
