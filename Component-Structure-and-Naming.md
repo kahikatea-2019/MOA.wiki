@@ -1,7 +1,7 @@
 ## 📚 Student View 📚
 
 **StudentDashboard.jsx**
-  contains child components ...
+   contains child components ...
   - Header.jsx
   - ProgressBar.jsx
   - ProgressModule.jsx
@@ -12,7 +12,7 @@
 
 ## 📝 Assessments View 📝
 
- **Assessment.jsx  **  
+ **Assessment.jsx **  
   contains child components ...  
   - ChildComponent?
  
