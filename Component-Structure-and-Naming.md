@@ -1,6 +1,6 @@
 ## 📚 Student View 📚
 
-**StudentDashboard.jsx**
+**Dashboard.jsx**
    contains child components ...
   - Header.jsx
   - ProgressBar.jsx
