@@ -7,7 +7,7 @@
 https://github.com/kahikatea-2019/code-from-class/tree/master/s02e01-2
   
 ### Testing Components: 
-
+ https://goo.gl/RXzN9A - In the playlist
   
 ### Testing Actions and Reducers: 
 https://github.com/kahikatea-2019/code-from-class/tree/master/s06e01-2  
