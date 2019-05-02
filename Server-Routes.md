@@ -89,9 +89,8 @@ All routes prefixed with `/api/v1/auth`
 Sends user sign in information:
 ```js
 { 
-    "name": "joe",
-    "surname":"blogs",
-    "password":"1234"
+    "email": "joe@blogs.com",
+    "password": "1234"
 }
 ```  
 Success returns:
@@ -115,10 +114,13 @@ Fail returns:
 Creates user registration information in the database:
 ```js
 {
-    "name": "joe",
-    "surname":"blogs",
-    "role": "123",
-    "password":"1234"
+    "firstName": "joe",
+    "lastName": "blogs",
+    "email": "joe@blogs.com",
+    "password":"1234",
+    "role": "student",
+    "cohort": "kahikatea"
+    
 }
 ```
 Success returns:
