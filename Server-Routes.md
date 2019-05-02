@@ -22,26 +22,6 @@ Receives the studentId and returns the assessment statuses for the given student
 ```
   
 ## 📝 Individual Assessment View 📝
-  
-### GET /assessments/:id  
-Returns the individual assessment and form for evidence:
-```js
-[
-    {
-        "id": 1,
-        "module_id": 1,
-        "title": "1. Use Git and terminal commands to manage a code base",
-        "description": "desc",
-        "link": "link",
-        "week_day": "weekday",
-        "student_id": 1,
-        "assessment_id": 1,
-        "status_id": 4,
-        "evidence": "evidence",
-        "date_modified": "2019-02-24 22:55:20"
-    }
-]
-```
 
 ### PUT /assessments/:id  
 Updates assessment evidence information in the database:
