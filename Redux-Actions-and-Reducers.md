@@ -18,9 +18,9 @@ This handles an array of objects filled with assessment info.
 
 These actions    
 
-`REQUEST_STUDENT_ASSESSMENT_STATUSES`
+`REQUEST_ASSESSMENT_STATUSES`
 
-`RECIEVE_STUDENT_ASSESSMENT_STATUSES`
+`RECIEVE_ASSESSMENT_STATUSES`
 
 For this reducer
 
