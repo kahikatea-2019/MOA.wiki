@@ -49,8 +49,6 @@ Expected response to client (JSON):
 }
 ```
 
-`example data request used in postman here`
-
 postman PUT request:
 
 ![https://i.ibb.co/G0P94J0/Postman-json-body.png](https://i.ibb.co/G0P94J0/Postman-json-body.png)
