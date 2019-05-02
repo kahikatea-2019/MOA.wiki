@@ -11,7 +11,7 @@
 id | firstname | surname | email | hash | role
 ---|------|---------|------ |------|------
 1  | Jane | Doe     | janedoe@mail.com | #   | facilitator
-2  | John | Doe     | janedoe@mail.com |#   | student
+2  | John | Doe     | johndoe@mail.com |#   | student
 
 ### Cohorts
 
