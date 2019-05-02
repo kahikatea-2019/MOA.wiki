@@ -8,7 +8,7 @@
 
 ### Users
 
-id | name | surname | hash | role
+id | firstname | surname | hash | role
 ---|------|---------|------|------
 1  | Jane | Doe     |  #   | facilitator
 2  | John | Doe     |  #   | student
@@ -21,9 +21,9 @@ id | name      | year | campus
 
 ### Students
 
-id | user_id | cohort_id | first_name | last_name
----|---------|-----------|------------|-----------
-1  |    2    |     1     | John       | Smith
+id | user_id | cohort_id |
+---|---------|-----------|
+1  |    2    |     1     |
 
 
 ### Assessments
