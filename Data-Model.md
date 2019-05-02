@@ -26,32 +26,33 @@ id | user_id | cohort_id |
 
 ### Assessments
 
-id | module_id  | title | description | week_day
----|------------|-------|-------------|---------
-1 | 1 | 1. Use Git and terminal commands to manage a code base | desc | weekday
-2 | 1 | 2. Use npm to manage library dependencies | desc | weekday
-3 | 1 | 3. Create well structured and tested code using JavaScript ES6 | desc | weekday
-4 | 1 | 4. Design, build and use a relational database to persist data | desc | weekday
-5 | 1 | 5. Create code which reads and writes to the filesystem | desc | weekday
-6 | 1 | 6. Build a Command Line Interface tool | desc | weekday
-7 | 2 | 1. Produce and deploy a tested HTTP server with a restful JSON API | desc | weekday
-8 | 2 | 2. Create both server and client code that consumes a HTTP API | desc | weekday
-9 | 2 | 3. Create a rich client application using React and Redux | desc| weekday
-10 | 2 | 4. Create a responsive website using HTML and CSS | desc | weekday
-11 | 2 | 5. Use routing libraries to manage large client and server code bases| desc | weekday
-12 | 2 | 6. Secure a web application using Authentication libraries | desc | weekday
-13 | 3 | 1. Manage a programming team using agile management techniques | desc | weekday
-14 | 3 | 2. Give and receive constructive feedback to/from team mates | desc | weekday
-15 | 3 | 3. Present a technical project to a non-technical audience | desc | weekday
-16 | 3 | 4. Research a novel technology and teach it to others | desc | weekday
-17 | 3 | 5. Deliver a code review and provide technical feedback| desc | weekday
-18 | 3 | 6. Review a presentation and provide meaningful feedback | desc | weekday
-19 | 4 | 1. Create and follow a self-directed learning and personal development plan | desc | weekday 
-20 | 4 | 2. Practice attentive listening and intentional clarifying questions | desc | weekday 
-21 | 4 | 3. Display inclusive and supportive behaviour towards all team mates | desc | weekday  
-22 | 4 | 4. Resolve interpersonal conflict in a technical project | desc | weekday
-23 | 4 | 5. Hold a difficult conversation | desc | weekday
-24 | 4 | 6. Actively contribute to creating a productive and inclusive team culture | desc | weekday  
+id | module_id  | title | description |
+---|------------|-------|-------------|
+1 | 1 | 1. Use Git and terminal commands to manage a code base | desc 
+2 | 1 | 2. Use npm to manage library dependencies | desc 
+3 | 1 | 3. Create well structured and tested code using JavaScript ES6 | desc 
+4 | 1 | 4. Design, build and use a relational database to persist data | desc 
+5 | 1 | 5. Create code which reads and writes to the filesystem | desc 
+6 | 1 | 6. Build a Command Line Interface tool | desc 
+7 | 2 | 1. Produce and deploy a tested HTTP server with a restful JSON API | desc 
+8 | 2 | 2. Create both server and client code that consumes a HTTP API | desc 
+9 | 2 | 3. Create a rich client application using React and Redux | desc
+10 | 2 | 4. Create a responsive website using HTML and CSS | desc 
+11 | 2 | 5. Use routing libraries to manage large client and server code bases| desc 
+12 | 2 | 6. Secure a web application using Authentication libraries | desc 
+13 | 3 | 1. Manage a programming team using agile management techniques | desc 
+14 | 3 | 2. Give and receive constructive feedback to/from team mates | desc 
+15 | 3 | 3. Present a technical project to a non-technical audience | desc 
+16 | 3 | 4. Research a novel technology and teach it to others | desc 
+17 | 3 | 5. Deliver a code review and provide technical feedback| desc 
+18 | 3 | 6. Review a presentation and provide meaningful feedback | desc 
+19 | 4 | 1. Create and follow a self-directed learning and personal development plan | desc 
+20 | 4 | 2. Practice attentive listening and intentional clarifying questions | desc 
+21 | 4 | 3. Display inclusive and supportive behaviour towards all team mates | desc 
+22 | 4 | 4. Resolve interpersonal conflict in a technical project | desc 
+23 | 4 | 5. Hold a difficult conversation | desc 
+24 | 4 | 6. Actively contribute to creating a productive and inclusive team culture | desc 
+
 ### Students_Assessments
 
 id | student_id  | assessment_id | status_id | evidence | date_modified
