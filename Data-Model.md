@@ -108,6 +108,6 @@ id | name
 ---|------
 1 | not started
 2 | in progress
-3 | done - awaiting review
-4 | completed
+3 | awaiting review
+4 | complete
 
