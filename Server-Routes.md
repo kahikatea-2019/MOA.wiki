@@ -5,10 +5,20 @@ Gets the bundle. All other non-api routes also return the bundle.
 
 ## 📚 Students Dashboard View 📚
 
-### GET /students/:id?view=modules   
-Returns the dashboard in modules view for the individual student:
+### GET /students/:id
+Receives the studentId and returns the assessment statuses for the given student:
 ```js
 // example return from postman here
+[
+    {
+        "studentId": 42,
+        "assessmentId": 1,
+        "status_id": 4,
+        "evidence": "link to student's branch",
+        "dateModified": "2019-02-24 22:55:20"      
+    },
+    // ... Return status for each assessment
+]
 ```
   
 ## 📝 Individual Assessment View 📝
