@@ -1,7 +1,5 @@
-### Use this as a guide for the data.  
+### This is a guide - if you feel changes are needed please speak to a product owner.  
 ### Details of seed information below.
-
-![data model v2](https://github.com/harakeke-2019/EDAMAME/blob/dev/datamodelv2.png)
 
 
 ***
