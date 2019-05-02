@@ -23,33 +23,23 @@ Receives the studentId and returns the assessment statuses for the given student
   
 ## 📝 Individual Assessment View 📝
 
-### PUT /assessments/:id  
-Updates assessment evidence information in the database:
+### PUT /assessments/:id
+Updates this student's assessment data:
 
-Expected PUT request(JSON) from client (note: studentId is an integer):
+Expected body of PUT request from client:
 ```js
-{ 
-"evidence": "new evidence",
-"date": "2019-01-23 09:30:05",
-"studentId": 3 
+{
+  "studentId": 42
+  "evidence": "new evidence",
+  "date": "2019-01-23 09:30:05",
 }
 ```
 Expected response to client (JSON):
-```
+```js
 {
-    "notice": "Evidence has been updated!"
+  "notice": "Evidence has been updated!"
 }
 ```
-
-postman PUT request:
-
-![https://i.ibb.co/G0P94J0/Postman-json-body.png](https://i.ibb.co/G0P94J0/Postman-json-body.png)
-
-
-This should update the 'student_assessments'
-database
-![https://i.ibb.co/7QPGM5g/DB.png](https://i.ibb.co/7QPGM5g/DB.png)
-
 
 ## Other Assessment Routes  
 
