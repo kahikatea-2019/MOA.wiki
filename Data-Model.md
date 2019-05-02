@@ -6,7 +6,7 @@
 
 ### Users
 
-id | firstname | lastname | email | hash | role
+id | first_name | last_name | email | hash | role
 ---|------|---------|------ |------|------
 1  | Jane | Doe     | janedoe@mail.com | #   | facilitator
 2  | John | Doe     | johndoe@mail.com |#   | student
@@ -63,7 +63,7 @@ id | student_id  | assessment_id | status_id | evidence | date_modified
 
 ### Modules
 
-id |title
+id | title
 ---|-----
 1 | Module 1: Core Programming
 2 | Module 2: Web development
