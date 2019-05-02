@@ -8,10 +8,10 @@
 
 ### Users
 
-id | firstname | surname | hash | role
----|------|---------|------|------
-1  | Jane | Doe     |  #   | facilitator
-2  | John | Doe     |  #   | student
+id | firstname | surname | email | hash | role
+---|------|---------|------ |------|------
+1  | Jane | Doe     | janedoe@mail.com | #   | facilitator
+2  | John | Doe     | janedoe@mail.com |#   | student
 
 ### Cohorts
 
