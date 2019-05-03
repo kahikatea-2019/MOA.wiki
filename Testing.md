@@ -19,4 +19,4 @@ https://github.com/kahikatea-2019/code-from-class/tree/master/s01e05-2
 https://github.com/kahikatea-2019/code-from-class/tree/master/s03e03-2
 
 ### Testing db functions: 
-https://github.com/kahikatea-2019/fullstack-testing
+https://github.com/kahikatea-2019/fullstack-testing/tree/master/server/db
