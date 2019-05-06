@@ -3,11 +3,12 @@
 **Dashboard.jsx**
    contains child components ...
   - Header.jsx
-  - ProgressBar.jsx
-  - ProgressModule.jsx
+  - CohortProgress.jsx
+  - ProgressModuleList.jsx
+    - ProgressModule.jsx
 - DropdownModule.jsx
 
-![Dshboard](https://i.imgur.com/ai7bwHW.png)
+![Dashboard](https://i.imgur.com/ai7bwHW.png)
 
 
 ## 📝 Assessments View 📝
